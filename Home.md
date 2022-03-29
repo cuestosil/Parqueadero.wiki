@@ -1,5 +1,5 @@
 ### Aplicacion Parqueadero
- Programación Orientada Objeto del semestre 2022-2 
+ Aplicacion que permite gestionar un parqueadero de motos, con un cupo maximo de 30 espacios.
 
 La aplicación es versión Stand-alone que gestiona un parqueadero. 
 
