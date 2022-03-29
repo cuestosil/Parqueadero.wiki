@@ -9,8 +9,9 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Un máximo de 30 motos|
 | Postcondiciones | N/A |
-| Mockup| 
 | Autor | Diego Alejandro Cuesto Silva - 28/03/2022 |
+| Mockup| 
+
 
 ## Flujo
 
