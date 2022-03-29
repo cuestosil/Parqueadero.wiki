@@ -10,3 +10,14 @@
 | Precondiciones  | Un máximo de 30 motos|
 | Postcondiciones | N/A |
 | Mockup| 
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Registrar los datos entrada |  |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que la placa sea de tres numeros y tres letras|
+| | 5. Validar que la placa del conductor coincida con la placa a la hora de salida|
+| | 6. Validar el tipo de fecha|
+| | 7. Generar el mensaje de ingreso de la moto . |
