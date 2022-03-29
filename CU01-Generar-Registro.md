@@ -21,3 +21,4 @@
 | | 5. Validar que la placa del conductor coincida con la placa a la hora de salida|
 | | 6. Validar el tipo de fecha|
 | | 7. Generar el mensaje de ingreso de la moto . |
+
