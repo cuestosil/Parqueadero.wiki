@@ -3,5 +3,5 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-Generar Registro) | Generar Registro.   | Alta | 
+| [CU01](CU01-Generar-Registro) | Generar Registro.   | Alta | 
 
