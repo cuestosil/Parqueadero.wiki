@@ -28,6 +28,6 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de digite bien la placa|
+|  | 3.3. Volver a la pantalla para digitar bien la placa|
 
 
