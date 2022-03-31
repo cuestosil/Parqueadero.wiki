@@ -4,4 +4,5 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-Generar-Registro) | Generar Registro.   | Alta | 
+| [CU02](CU02-Generar-Registro) | Generar Registro de salida.   | Alta | 
 
