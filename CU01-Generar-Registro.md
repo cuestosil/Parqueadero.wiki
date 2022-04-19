@@ -9,7 +9,7 @@
 | Precondiciones  | Un máximo de 30 motos|
 | Postcondiciones | N/A |
 | Mockup| 
-![image](https://user-images.githubusercontent.com/102123135/162221771-cdca617c-4325-4163-843f-01366c60350a.png)
+![image](https://user-images.githubusercontent.com/102123135/164018140-a82d9ce4-4b15-4f07-91db-1bf9ce625485.png)
 
 
 | Autor | Diego Alejandro Cuesto Silva - 28/03/2022 |
