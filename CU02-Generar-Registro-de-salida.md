@@ -1,9 +1,9 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Salida |
-| Descripción | crear un registro con los datos placa, fecha, hora de ingreso, identificación del conductor (nombre y numero de documento)|
+| Descripción | Al momento de salir, sacar el vehiculo ingresando la placa, mostrando un valor a pagar del tiempo de estadia|
 | Datos entrada| placa |
-| Datos salida| Anuncio "Ya puede retirar su vehiculó" |
+| Datos salida| Anuncio "Ya puede retirar su vehiculó y el valor del parqueadero es: " |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Debe ser la misma placa|
@@ -27,5 +27,5 @@
 | Paso | Solución|
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.2. Mensaje en pantalla "No hay vehículos para retirar"|
 |  | 3.3. Volver a la pantalla para digitar bien la placa|
