@@ -9,7 +9,7 @@
 | Precondiciones  | Debe ser la misma placa|
 | Postcondiciones | N/A |
 | Mockup| 
-| Autor | Diego Alejandro Cuesto Silva - 28/03/2022 |
+| Autor | Diego Alejandro Cuesto Silva - 18/05/2022 |
 
 ## Flujo
 
