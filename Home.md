@@ -10,10 +10,4 @@ La aplicación es versión Stand-alone que gestiona un parqueadero.
 | Gestor de archivos ||
 | JCalendar ||
 
-
-
-Elaborado por: Diego Cuesto
-
-Dirigido por: Giovanny Briceño
-
 Institución: Universidad Central
