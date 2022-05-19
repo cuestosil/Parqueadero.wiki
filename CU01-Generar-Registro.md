@@ -1,6 +1,6 @@
 | Campo| Información|
 | -----| ---- |
-| Nombre | Crear Registro |
+| Nombre | Generar Registro |
 | Descripción | crear un registro con los datos placa, fecha, hora de ingreso, identificación del conductor (nombre y numero de documento)|
 | Datos entrada| placa, fecha, hora de ingreso, identificación del conductor |
 | Datos salida| placa |
