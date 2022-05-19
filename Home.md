@@ -6,6 +6,8 @@ La aplicación es versión Stand-alone que gestiona un parqueadero.
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
+| JDK |1.8 o superior|
+
 
 Elaborado por: Diego Cuesto
 
