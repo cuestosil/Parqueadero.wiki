@@ -1,9 +1,9 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Salida |
-| Descripción | Al momento de salir, sacar el vehiculo ingresando la placa, mostrando un valor a pagar del tiempo de estadia|
+| Descripción | Al momento de salir, sacar el vehiculo ingresando la placa, mostrando un valor a pagar del tiempo de estadia y mostrar cuantos cupos hay en el parqueadero|
 | Datos entrada| placa |
-| Datos salida| Anuncio "Ya puede retirar su vehiculó y el valor del parqueadero es: " |
+| Datos salida| Hora de salida, valor a pagar del parqueadero y cupos restantes |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Debe ser la misma placa|
