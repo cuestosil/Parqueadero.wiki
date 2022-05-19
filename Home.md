@@ -8,6 +8,6 @@ La aplicación es versión Stand-alone que gestiona un parqueadero.
 | JDK |1.8 o superior|
 | JUnit ||
 | Gestor de archivos ||
-| JCalendar ||
+| JCalendar |1.4 jar|
 
 Institución: Universidad Central
